@@ -10,7 +10,8 @@ is often used for character sprites and some UI elements.
 
 ### CZ1
 CZ1 is a compressed format usually used to store font bitmaps. The basis of many
-of the other formats compression is based on the compression in CZ1.
+of the other formats compression is based on the compression in CZ1. Most font files
+encountered will be palette mapped 8 BPP.
 
 The compression is an implementation of 
 [LZW compression](https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv%E2%80%93Welch),
@@ -20,12 +21,12 @@ so it's relatively simple and provides a good degree of compression.
 CZ2 is a compressed format used to store fonts.
 
 ### CZ3
-CZ3 is a compressed format used to store mainly CGs. The compression for is 
-slightly worse than PNG.
+CZ3 is a compressed format used to store mainly CGs. The compression is slightly 
+worse than PNG.
 
 ### CZ4
 CZ4 is a compressed format used to store CGs, character sprites, and UI elements.
-Its compression is on-par with or even better than PNG files.
+Its compression is on-par with or even better than PNG.
 
 
 ## Specifications
